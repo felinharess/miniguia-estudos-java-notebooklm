@@ -161,11 +161,11 @@ Este projeto representa um passo importante na jornada rumo ao nível **Sênior 
 
 ## 🔗 Link do Repositório
 
-> (Adicione aqui o link do seu repositório após publicar)
+>(https://notebooklm.google.com/notebook/720269e6-dc47-4b69-b559-ee6cc8807964)
 
 ---
 
 ## 👨‍💻 Autor
 
 Felipe Linhares
-Desenvolvedor em formação | Java | Spring Boot | React
+Desenvolvedor em formação | Java | Spring Boot 
